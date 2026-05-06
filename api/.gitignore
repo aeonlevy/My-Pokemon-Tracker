@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.chalice/deployments/
+.chalice/venv/
+vendor/
+*.zip
+.DS_Store
+venv/
+.env
